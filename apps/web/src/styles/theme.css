@@ -1,0 +1,30 @@
+/* Własne tokeny Tailwinda – np. `--color-primary` daje klasy bg-primary, text-primary itd. */
+@theme {
+  /* Dodawanie kolorów */
+  /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
+  --color-primary: #2851f7;
+  --color-primary-hover: #1f40d1;
+  --color-on-primary: #ffffff;
+  --color-background: #f5f6fa;
+  --color-surface: #ffffff;
+  --color-text: #1b1d24;
+  --color-text-muted: #6b7080;
+  --color-border: #d9dce5;
+  --color-danger: #d93025;
+
+  /* Dodawanie fontów */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
+
+  /* Dodawanie tekstu */
+  --text-h1: 2.5rem; /* 40px */
+  --text-h1--line-heigth: 1.2; /* 120% */
+  --text-h1--font-weight: 700;
+  --text-h1--letter-spacing: -0.02em; /* -2% */
+
+  /* Promienie i cienie */
+  --radius-card: 16px;
+  --shadow-card: 0 4px 16px 0 rgb(0 0 0 / 0.08);
+
+  /* Szerokość i dopasowania */
+  --container-app: 1280px;
+}
