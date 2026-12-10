@@ -22,8 +22,8 @@
   --text-h1--letter-spacing: -0.02em; /* -2% */
 
   /* Promienie i cienie */
-  --radius-card: 16px;
-  --shadow-card: 0 4px 16px 0 rgb(0 0 0 / 0.08);
+  --radius-card: 30px;
+  --shadow-card: 0 4px 4px 0 rgb(0 0 0 / 0.25);
 
   /* Szerokość i dopasowania */
   --container-app: 1280px;
