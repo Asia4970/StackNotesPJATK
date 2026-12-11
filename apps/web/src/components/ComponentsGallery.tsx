@@ -1,0 +1,22 @@
+import { LogoDemo } from './demos/LogoDemo'
+import { ProfileButtonDemo } from './demos/ProfileButtonDemo'
+import { PrzedmiotNotatkiDemo } from './demos/PrzedmiotNotatkiDemo'
+import { TematNotatkiDemo } from './demos/TematNotatkiDemo'
+
+export function ComponentsGallery() {
+  return (
+    <section className='flex flex-col gap-8 p-8'>
+      <h2>Logo</h2>
+      <LogoDemo />
+
+      <h2>TematNotatki</h2>
+      <TematNotatkiDemo />
+
+      <h2>ProfilButton</h2>
+      <ProfileButtonDemo />
+
+      <h2>PrzedmiotNotatki</h2>
+      <PrzedmiotNotatkiDemo />
+    </section>
+  )
+}
