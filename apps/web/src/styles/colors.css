@@ -12,7 +12,8 @@
   --color-beige-100: #f5efe6;
   --color-beige-200: #e8dfca;
   --color-beige-300: #cab37d;
-
+  --color-tag-default: #e1ecf5;
+  --color-tag-hover: #cde4f6;
   /* Dodawanie fontów */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
 
