@@ -2,16 +2,18 @@
 @theme {
   /* Dodawanie kolorów */
   /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
-  --color-primary: #2851f7;
-  --color-primary-hover: #1f40d1;
-  --color-on-primary: #ffffff;
-  --color-background: #f5f6fa;
-  --color-surface: #ffffff;
-  --color-text: #1b1d24;
-  --color-text-muted: #6b7080;
-  --color-border: #d9dce5;
-  --color-danger: #d93025;
-
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-muted: #788594;
+  --color-blue-100: #cbdceb;
+  --color-blue-300: #94b1ce;
+  --color-blue-500: #6d94c5;
+  --color-blue-700: #3e70af;
+  --color-beige-100: #f5efe6;
+  --color-beige-200: #e8dfca;
+  --color-beige-300: #cab37d;
+  --color-tag-default: #e1ecf5;
+  --color-tag-hover: #cde4f6;
   /* Dodawanie fontów */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
 

@@ -1,0 +1,25 @@
+@layer base {
+  body {
+    @apply bg-beige-100 text-black font-sans;
+  }
+
+  h1 {
+    @apply text-header-1;
+  }
+
+  h2 {
+    @apply text-header-2;
+  }
+
+  h3 {
+    @apply text-header-3;
+  }
+
+  p {
+    @apply text-body;
+  }
+
+  a {
+    @apply text-blue-700 hover:text-blue-500;
+  }
+}

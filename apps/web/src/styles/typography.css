@@ -1,0 +1,36 @@
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Roboto Mono Variable", ui-monospace, monospace;
+  --font-accent: "Afacad Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --text-header-1: 2rem;
+  --text-header-1--font-weight: 700;
+
+  --text-header-2: 1.5rem;
+  --text-header-2--line-height: 1.3333;
+  --text-header-2--font-weight: 600;
+
+  --text-header-3: 1.25rem;
+  --text-header-3--line-height: 1.4;
+  --text-header-3--font-weight: 600;
+
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+
+  --text-label: 1rem;
+  --text-label--line-height: 1.5;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.3333;
+
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.4286;
+
+  --text-note-title-small: 1.4375rem;
+  --text-user-name-small: 1.125rem;
+  --text-search: 1.5625rem;
+  --text-save: 1.875rem;
+  --text-stack-notes: 1.75rem;
+  --text-pol-small: 1rem;
+  --text-tag: 1.0625rem;
+}

@@ -1,9 +1,6 @@
-import { useState } from 'react'
-import { Button } from './components/ui/Button'
+import TokensGallery from './components/TokensGallery'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <main className='flex min-h-screen flex-col items-center justify-center gap-6 bg-slate-50 p-8 text-slate-900'>
       <div className='text-center'>
