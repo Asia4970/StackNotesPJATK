@@ -14,7 +14,7 @@ export function SearchScreen({ selectedId, onNavigate }: ScreenProps) {
     .filter((w) => w !== '')
   const results = getNotes().filter((n) => {
     if (words.length === 0) return true
-    const text = `${n.title} ${n.subject} ${n.author}`.toLowerCase()
+    const text = `${n.title} ${n.subject} ${n.author} ${n.topics.join(' ')}`.toLowerCase()
     return words.some((w) => text.includes(w))
   })
 
@@ -42,7 +42,7 @@ export function SearchScreen({ selectedId, onNavigate }: ScreenProps) {
               key={n.id}
               note={n}
               onSelect={(id) => onNavigate('details', id)}
-              onSubjectSelect={(subject) => onNavigate('subject', subject)}
+              onSubjectSelect={(subject) => onNavigate('search', subject)}
               onAuthorSelect={(author) => onNavigate('profile', author)}
               onCommentsSelect={(id) => onNavigate('details', id)}
             />

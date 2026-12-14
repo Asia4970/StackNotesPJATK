@@ -14,8 +14,8 @@ const iconButton =
 
 export function AppHeader({ initials, onHomeClick, onProfileClick, onMenuClick }: AppHeaderProps) {
   return (
-    <header className='flex items-center gap-4 bg-tag-default px-12 py-8'>
-      <Logo />
+    <header className='flex items-center gap-4 bg-tag-default px-12 py-3'>
+      <Logo className='h-12 text-xl' />
       <div className='ml-auto flex items-center gap-4'>
         <button
           type='button'
@@ -23,11 +23,11 @@ export function AppHeader({ initials, onHomeClick, onProfileClick, onMenuClick }
           onClick={onHomeClick}
           className={iconButton}
         >
-          <House className='size-8' />
+          <House className='size-7' />
         </button>
         <ProfileButton initials={initials} size='sm' onClick={onProfileClick} />
         <button type='button' aria-label='Menu' onClick={onMenuClick} className={iconButton}>
-          <EllipsisVertical className='size-8' />
+          <EllipsisVertical className='size-7' />
         </button>
       </div>
     </header>
