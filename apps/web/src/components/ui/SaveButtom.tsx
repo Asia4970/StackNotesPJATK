@@ -31,11 +31,11 @@ export function SaveButtom({
     <button
       type={type}
       aria-pressed={saved}
-      className={`inline-flex h-12 items-center justify-center gap-6 rounded-lg border border-border bg-surface px-6 text-body text-primary shadow-card hover:brightness-95 focus-visible:outline-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-50 ${className}`}
+      className={`inline-flex h-17 w-50 items-center justify-center gap-5 rounded-small border border-beige-400 px-6 font-accent text-save text-primary shadow-card transition hover:bg-beige-250 active:translate-y-0.5 active:bg-beige-250 active:shadow-none focus-visible:outline-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-50 ${saved ? 'bg-beige-250' : 'bg-beige-200'} ${className}`}
       {...props}
     >
-      <Bookmark className={`size-6 ${saved ? 'fill-primary' : ''}`} />
-      zapisz
+      <Bookmark className={`size-11 shrink-0 ${saved ? 'fill-primary' : ''}`} />
+      {saved ? 'zapisano' : 'zapisz'}
     </button>
   )
 }
