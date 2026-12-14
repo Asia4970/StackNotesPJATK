@@ -10,14 +10,13 @@ type ProfileButtonProps = ComponentProps<'button'> & {
 }
 
 const variants: Record<Variant, string> = {
-  primary:
-    'bg-blue-500 text-white hover:bg-blue-700 focus-visible:outline-blue-700',
+  primary: 'bg-blue-500 text-white hover:bg-blue-700 focus-visible:outline-blue-700',
   secondary:
     'bg-beige-100 text-blue-700 border border-blue-300 hover:bg-beige-200 focus-visible:outline-blue-500',
 }
 
 const sizes: Record<Size, string> = {
-    sm: 'size-12 text-xl',
+  sm: 'size-12 text-xl',
   md: 'size-18 text-lg',
 }
 
