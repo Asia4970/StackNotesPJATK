@@ -1,13 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import {
-  CircleHelp,
-  Folder,
-  GraduationCap,
-  House,
-  Search,
-  Settings,
-  Trophy,
-} from 'lucide-react'
+import { CircleHelp, Folder, GraduationCap, House, Search, Settings, Trophy } from 'lucide-react'
 import { Logo } from './ui/Logo'
 
 type SidebarProps = {
@@ -38,8 +30,9 @@ export function Sidebar({ active, onSelect }: SidebarProps) {
       <button
         key={item.id}
         type='button'
+        aria-current={isActive ? 'page' : undefined}
         onClick={() => onSelect(item.id)}
-        className={`flex w-full items-center gap-4 rounded-2xl px-4 py-2 text-left text-xl text-blue-500 transition hover:bg-blue-100 active:bg-blue-300 active:text-white focus-visible:outline-2 focus-visible:outline-blue-700 ${isActive ? 'bg-blue-100' : ''}`}
+        className={`flex w-full items-center gap-4 rounded-button px-4 py-2 text-left text-header-3 font-normal text-blue-500 transition hover:bg-blue-100 active:bg-blue-300 active:text-white focus-visible:outline-2 focus-visible:outline-blue-700 ${isActive ? 'bg-blue-100' : ''}`}
       >
         <Icon className='size-6 shrink-0' />
         {item.label}
@@ -53,7 +46,7 @@ export function Sidebar({ active, onSelect }: SidebarProps) {
       <nav className='flex flex-col gap-2'>{mainItems.map(renderItem)}</nav>
       <hr className='border-beige-300' />
       <nav className='flex flex-col gap-2'>{bottomItems.map(renderItem)}</nav>
-      <div className='mt-auto flex flex-col items-center gap-4 rounded-2xl bg-blue-100 p-6 text-center font-accent text-header-2 font-normal text-blue-500'>
+      <div className='mt-auto flex flex-col items-center gap-4 rounded-button bg-blue-100 p-6 text-center font-accent text-header-2 font-normal text-blue-500'>
         <GraduationCap className='size-20' />
         Zbieraj punkty i odbieraj nagrody!
       </div>

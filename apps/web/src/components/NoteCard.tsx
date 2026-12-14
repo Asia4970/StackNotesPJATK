@@ -1,6 +1,8 @@
-import { Bookmark, Heart, MessageCircle } from 'lucide-react'
+import { Heart, MessageCircle } from 'lucide-react'
 import { useState } from 'react'
 import type { Note } from '../types'
+import { SaveButtom } from './ui/SaveButtom'
+import { Tag } from './ui/Tag'
 
 type NoteCardProps = {
   note: Note
@@ -23,11 +25,11 @@ export function NoteCard({
   onCommentsSelect,
 }: NoteCardProps) {
   const [liked, setLiked] = useState(false)
-    const [saved, setSaved] = useState(false)
+  const [saved, setSaved] = useState(false)
   const likes = note.likes + (liked ? 1 : 0)
 
   return (
-    <article className='relative aspect-video w-full overflow-hidden rounded-2xl bg-white shadow-card'>
+    <article className='relative aspect-video w-full overflow-hidden rounded-card bg-white shadow-card'>
       <button
         type='button'
         onClick={() => onSelect(note.id)}
@@ -42,26 +44,19 @@ export function NoteCard({
 
       <div className='pointer-events-none relative flex h-full flex-col justify-between p-3'>
         <div className='flex items-start justify-between gap-2'>
-          <button
-            type='button'
-            onClick={() => onSubjectSelect(note.subject)}
-            className='pointer-events-auto max-w-full truncate rounded-full border border-blue-300 bg-blue-100 px-6 text-tag text-blue-500 transition hover:bg-blue-300 hover:text-white active:bg-blue-500 active:text-white focus-visible:outline-2 focus-visible:outline-blue-700'
-          >
-            {note.subject}
-          </button>
+          <span className='pointer-events-auto'>
+            <Tag label={note.subject} onClick={() => onSubjectSelect(note.subject)} />
+          </span>
           {showBookmark && (
-                      <button
-              type='button'
-              aria-label='Zapisz notatkę'
-              aria-pressed={saved}
+            <SaveButtom
+              iconOnly
+              saved={saved}
+              className='pointer-events-auto'
               onClick={() => {
                 setSaved(!saved)
                 onBookmark(note.id)
               }}
-              className='pointer-events-auto shrink-0 rounded-full p-1 text-blue-500 transition hover:bg-blue-100 active:bg-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700'
-            >
-              <Bookmark className={`size-6 ${saved ? 'fill-blue-500' : ''}`} />
-            </button>
+            />
           )}
         </div>
 
