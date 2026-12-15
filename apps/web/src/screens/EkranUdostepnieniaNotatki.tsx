@@ -13,7 +13,7 @@ export function EkranUdostepnieniaNotatki({ selectedId, onNavigate }: ScreenProp
     return (
       <main className='mx-auto flex max-w-7xl flex-col gap-6 p-8'>
         <p>Nie znaleziono notatki</p>
-        <Button variant='secondary' onClick={() => onNavigate('EkranStronyGłównej')}>
+        <Button variant='secondary' onClick={() => onNavigate('EkranStronyGlownej')}>
           Wróć
         </Button>
       </main>
@@ -69,10 +69,10 @@ export function EkranUdostepnieniaNotatki({ selectedId, onNavigate }: ScreenProp
           />
 
           <div className='flex gap-4'>
-            <Button variant='secondary' onClick={() => onNavigate('EkranStronyGłównej')}>
+            <Button variant='secondary' onClick={() => onNavigate('EkranStronyGlownej')}>
               Udostępnij
             </Button>
-            <Button onClick={() => onNavigate('EkranStronyGłównej')}>Anuluj</Button>
+            <Button onClick={() => onNavigate('EkranStronyGlownej')}>Anuluj</Button>
           </div>
         </div>
       </div>
