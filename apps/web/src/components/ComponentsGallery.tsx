@@ -1,3 +1,4 @@
+import { HomeButtonDemo } from './demos/HomeButtonDemo'
 import { LogoDemo } from './demos/LogoDemo'
 import { ProfileButtonDemo } from './demos/ProfileButtonDemo'
 import { PrzedmiotNotatkiDemo } from './demos/PrzedmiotNotatkiDemo'
@@ -17,6 +18,9 @@ export function ComponentsGallery() {
 
       <h2>PrzedmiotNotatki</h2>
       <PrzedmiotNotatkiDemo />
+
+      <h2>HomeButton</h2>
+      <HomeButtonDemo />
     </section>
   )
 }
