@@ -10,6 +10,7 @@ export const notes: Note[] = [
     likes: 92,
     comments: 35,
     isShared: true,
+    editedAt: 'Edytowano wczoraj',
   },
   {
     id: 'n2',
@@ -40,6 +41,7 @@ export const notes: Note[] = [
     likes: 7,
     comments: 1,
     isShared: true,
+    editedAt: 'Edytowano 3 dni temu',
   },
   {
     id: 'n5',
@@ -50,5 +52,6 @@ export const notes: Note[] = [
     likes: 41,
     comments: 9,
     isShared: false,
+    editedAt: 'Edytowano dzisiaj',
   },
 ]
