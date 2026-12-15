@@ -19,7 +19,7 @@
 
   /* Dodawanie tekstu */
   --text-h1: 2.5rem; /* 40px */
-  --text-h1--line-heigth: 1.2; /* 120% */
+  --text-h1--line-height: 1.2; /* 120% */
   --text-h1--font-weight: 700;
   --text-h1--letter-spacing: -0.02em; /* -2% */
 
