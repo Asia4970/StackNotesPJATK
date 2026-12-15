@@ -8,6 +8,7 @@ export type Note = {
   comments: number
   isShared: boolean
   imageUrl?: string
+  editedAt?: string
 }
 
 export type Folder = {
