@@ -29,6 +29,7 @@ export type Screen =
   | 'EkranStronyGlownej'
   | 'EkranWyboruSzukanejNotatki'
   | 'EkranUdostepnieniaNotatki'
+  | 'EkranMoichNotatek'
   | 'gallery'
 
 export type ScreenProps = {
