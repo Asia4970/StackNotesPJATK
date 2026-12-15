@@ -32,7 +32,10 @@ export function EkranProfiluUzytkownika({ onNavigate }: ScreenProps) {
             >
               Moje
             </Button>
-            <Button className='bg-white text-black' onClick={() => onNavigate('EkranUdostepnieniaNotatki')}>
+            <Button
+              className='bg-white text-black'
+              onClick={() => onNavigate('EkranUdostepnieniaNotatki')}
+            >
               Dodaj notatkę
             </Button>
             <Button className='bg-white text-black' disabled>

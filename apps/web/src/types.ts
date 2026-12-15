@@ -1,4 +1,3 @@
-
 export type Note = {
   id: string
   title: string
@@ -25,7 +24,12 @@ export type User = {
   email: string
 }
 
-export type Screen = 'EkranProfiluUzytkownika' | 'EkranStronyGlownej' | 'EkranWyboruSzukanejNotatki' | 'EkranUdostepnieniaNotatki' | 'gallery'
+export type Screen =
+  | 'EkranProfiluUzytkownika'
+  | 'EkranStronyGlownej'
+  | 'EkranWyboruSzukanejNotatki'
+  | 'EkranUdostepnieniaNotatki'
+  | 'gallery'
 
 export type ScreenProps = {
   selectedId: string | null
