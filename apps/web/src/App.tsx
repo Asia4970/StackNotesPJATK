@@ -7,7 +7,7 @@ import { GalleryScreen } from './screens/GalleryScreen'
 import type { Screen } from './types'
 
 function App() {
-  const [screen, setScreen] = useState<Screen>('EkranStronyGłównej')
+  const [screen, setScreen] = useState<Screen>('EkranStronyGlownej')
   const [selectedId, setSelectedId] = useState<string | null>(null)
 
   function navigate(next: Screen, id?: string) {
@@ -22,10 +22,10 @@ function App() {
 
   return (
     <>
-      {screen === 'EkranStronyGłównej' && <EkranStronyGlownej {...screenProps} />}
+      {screen === 'EkranStronyGlownej' && <EkranStronyGlownej {...screenProps} />}
       {screen === 'EkranWyboruSzukanejNotatki' && <EkranWyboruSzukanejNotatki {...screenProps} />}
-      {screen === 'EkranUdostępnieniaNotatki' && <EkranUdostepnieniaNotatki {...screenProps} />}
-      {screen === 'EkranProfiluUżytkownika' && <EkranProfiluUzytkownika {...screenProps} />}
+      {screen === 'EkranUdostepnieniaNotatki' && <EkranUdostepnieniaNotatki {...screenProps} />}
+      {screen === 'EkranProfiluUzytkownika' && <EkranProfiluUzytkownika {...screenProps} />}
       {screen === 'gallery' && <GalleryScreen />}
     </>
   )

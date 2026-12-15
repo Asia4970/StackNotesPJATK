@@ -2,7 +2,8 @@ import type { User } from '../types'
 
 export const currentUser: User = {
   id: 'u1',
-  firstName: 'Jan',
+  firstName: 'Michał',
   lastName: 'Kowalski',
-  email: 'jan.kowalski@example.com',
+  fieldOfStudy: 'Kognitywistyka',
+  email: 's12345@pjwstk.edu.pl',
 }
