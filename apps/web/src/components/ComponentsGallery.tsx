@@ -19,6 +19,9 @@ export function ComponentsGallery() {
       <h2>TematNotatki</h2>
       <TematNotatkiDemo />
 
+      <h2>NoteCard</h2>
+      <NoteCardDemo />
+
       <h2>ProfilButton</h2>
       <ProfileButtonDemo />
 
