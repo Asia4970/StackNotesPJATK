@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { EkranMoichNotatek } from './screens/EkranMoichNotatek'
+import { EkranPodgladuNotatki } from './screens/EkranPodgladuNotatki'
 import { EkranProfiluUzytkownika } from './screens/EkranProfiluUzytkownika'
 import { EkranStronyGlownej } from './screens/EkranStronyGlownej'
 import { EkranUdostepnieniaNotatki } from './screens/EkranUdostepnieniaNotatki'
@@ -25,6 +26,7 @@ function App() {
     <>
       {screen === 'EkranStronyGlownej' && <EkranStronyGlownej {...screenProps} />}
       {screen === 'EkranWyboruSzukanejNotatki' && <EkranWyboruSzukanejNotatki {...screenProps} />}
+      {screen === 'EkranPodgladuNotatki' && <EkranPodgladuNotatki {...screenProps} />}
       {screen === 'EkranUdostepnieniaNotatki' && <EkranUdostepnieniaNotatki {...screenProps} />}
       {screen === 'EkranProfiluUzytkownika' && <EkranProfiluUzytkownika {...screenProps} />}
       {screen === 'EkranMoichNotatek' && <EkranMoichNotatek {...screenProps} />}

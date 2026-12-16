@@ -6,12 +6,16 @@
   --color-black: #000000;
   --color-muted: #788594;
   --color-blue-100: #cbdceb;
+  --color-blue-200: #9fafc5;
   --color-blue-300: #94b1ce;
   --color-blue-500: #6d94c5;
   --color-blue-700: #3e70af;
+  --color-primary: #6d94c5;
   --color-beige-100: #f5efe6;
   --color-beige-200: #e8dfca;
+  --color-beige-250: #ddd1ab;
   --color-beige-300: #cab37d;
+  --color-beige-400: #b1ab9d;
   --color-tag-default: #e1ecf5;
   --color-tag-hover: #cde4f6;
   /* Dodawanie fontów */
@@ -25,6 +29,8 @@
 
   /* Promienie i cienie */
   --radius-card: 30px;
+  --radius-button: 15px;
+  --radius-small: 10px;
   --shadow-card: 0 4px 4px 0 rgb(0 0 0 / 0.25);
 
   /* Szerokość i dopasowania */

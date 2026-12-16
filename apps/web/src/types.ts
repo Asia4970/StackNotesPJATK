@@ -8,7 +8,9 @@ export type Note = {
   comments: number
   isShared: boolean
   imageUrl?: string
-  editedAt?: string // dopisane
+  semester?: number
+  date?: string
+  description?: string
 }
 
 export type Folder = {
@@ -31,6 +33,7 @@ export type Screen =
   | 'EkranWyboruSzukanejNotatki'
   | 'EkranUdostepnieniaNotatki'
   | 'EkranMoichNotatek'
+  | 'EkranPodgladuNotatki'
   | 'gallery'
 
 export type ScreenProps = {

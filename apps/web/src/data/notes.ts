@@ -10,7 +10,11 @@ export const notes: Note[] = [
     likes: 92,
     comments: 35,
     isShared: true,
-    editedAt: 'Edytowano wczoraj',
+    imageUrl: '/notes/neurologia 2.png',
+    semester: 3,
+    date: '12.10.2026',
+    description:
+      'Krótkie podsumowanie najważniejszych informacji o LTP, receptorów NMDA i AMPA oraz roli kinaz w procesie plastyczności synaps.',
   },
   {
     id: 'n2',
@@ -21,6 +25,7 @@ export const notes: Note[] = [
     likes: 0,
     comments: 0,
     isShared: true,
+    imageUrl: '/notes/psychologia.png',
   },
   {
     id: 'n3',
@@ -41,7 +46,7 @@ export const notes: Note[] = [
     likes: 7,
     comments: 1,
     isShared: true,
-    editedAt: 'Edytowano 3 dni temu',
+    imageUrl: '/notes/matematyka.png',
   },
   {
     id: 'n5',
@@ -52,6 +57,17 @@ export const notes: Note[] = [
     likes: 41,
     comments: 9,
     isShared: false,
-    editedAt: 'Edytowano dzisiaj',
+    imageUrl: '/notes/baza_danych.png',
+  },
+  {
+    id: 'n6',
+    title: 'Fizyka kwantowa - wstęp',
+    subject: 'Fizyka',
+    topic: 'Kwanty',
+    author: 'Ania.N',
+    likes: 28,
+    comments: 6,
+    isShared: true,
+    imageUrl: '/notes/fizyka.png',
   },
 ]
