@@ -69,8 +69,10 @@ export function NoteDetails({
               <User className='size-9 shrink-0' />
               <span className='truncate'>{note.author}</span>
             </button>
-            {note.semester > 0 && <span>• &nbsp; {note.semester} semestr</span>}
-            <span>• &nbsp; {note.date}</span>
+            {note.semester !== undefined && note.semester > 0 && (
+              <span>• &nbsp; {note.semester} semestr</span>
+            )}
+            {note.date && <span>• &nbsp; {note.date}</span>}
           </div>
 
           {note.description ? (
@@ -79,11 +81,9 @@ export function NoteDetails({
             <p className='text-save text-muted'>Brak opisu</p>
           )}
 
-          {note.topics.length > 0 && (
+          {note.topic && (
             <div className='flex flex-wrap gap-x-12 gap-y-4'>
-              {note.topics.map((topic) => (
-                <Tag key={topic} label={topic} size='lg' onClick={() => onTopicSelect(topic)} />
-              ))}
+              <Tag label={note.topic} size='lg' onClick={() => onTopicSelect(note.topic)} />
             </div>
           )}
         </div>

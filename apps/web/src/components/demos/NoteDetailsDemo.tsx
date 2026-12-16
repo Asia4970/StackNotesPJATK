@@ -2,11 +2,11 @@ import { getNotes } from '../../data/api'
 import { NoteDetails } from '../NoteDetails'
 
 export function NoteDetailsDemo() {
-  const notes = getNotes()
-  const examples = [notes[6], notes[1], notes[12]].filter((n) => n !== undefined)
+  const examples = getNotes().slice(0, 3)
 
   return (
     <div className='flex flex-col gap-16 bg-beige-100 p-8'>
+      {examples.length === 0 && <p>Brak notatek</p>}
       {examples.map((n) => (
         <NoteDetails
           key={n.id}
