@@ -39,6 +39,7 @@ export function NoteCard({ note, onSelect }: NoteCardProps) {
           {note.comments}
         </span>
       </div>
+      {note.editedAt && <p className='text-sm text-muted'>{note.editedAt}</p>}
     </article>
   )
 }
