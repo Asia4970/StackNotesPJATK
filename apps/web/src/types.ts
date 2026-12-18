@@ -8,6 +8,7 @@ export type Note = {
   comments: number
   isShared: boolean
   imageUrl?: string
+  editedAt?: string
   semester?: number
   date?: string
   description?: string

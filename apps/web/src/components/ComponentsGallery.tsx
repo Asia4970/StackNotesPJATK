@@ -1,5 +1,6 @@
 import { AppHeaderDemo } from './demos/AppHeaderDemo'
 import { HomeButtonDemo } from './demos/HomeButtonDemo'
+import { HomeNoteCardDemo } from './demos/HomeNoteCardDemo'
 import { LogoDemo } from './demos/LogoDemo'
 import { NoteCardDemo } from './demos/NoteCardDemo'
 import { NoteDetailsDemo } from './demos/NoteDetailsDemo'
@@ -37,8 +38,8 @@ export function ComponentsGallery() {
       <h2>TopBar</h2>
       <TopBarDemo />
 
-      <h2>NoteCard</h2>
-      <NoteCardDemo />
+      <h2>HomeNoteCard</h2>
+      <HomeNoteCardDemo />
 
       <h2>AppHeader</h2>
       <AppHeaderDemo />

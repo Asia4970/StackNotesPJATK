@@ -10,6 +10,7 @@ export const notes: Note[] = [
     likes: 92,
     comments: 35,
     isShared: true,
+    editedAt: 'Edytowano wczoraj',
     imageUrl: '/notes/neurologia 2.png',
     semester: 3,
     date: '12.10.2026',
@@ -46,6 +47,7 @@ export const notes: Note[] = [
     likes: 7,
     comments: 1,
     isShared: true,
+    editedAt: 'Edytowano 3 dni temu',
     imageUrl: '/notes/matematyka.png',
   },
   {
@@ -57,6 +59,7 @@ export const notes: Note[] = [
     likes: 41,
     comments: 9,
     isShared: false,
+    editedAt: 'Edytowano dzisiaj',
     imageUrl: '/notes/baza_danych.png',
   },
   {
