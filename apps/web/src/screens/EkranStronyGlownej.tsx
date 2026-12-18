@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { NoteCard } from '../components/NoteCard'
+import { HomeNoteCard } from '../components/HomeNoteCard'
 import { Sidebar } from '../components/Sidebar'
 import { TopBar } from '../components/TopBar'
 import { getNotes } from '../data/api'
@@ -25,7 +25,7 @@ export function EkranStronyGlownej({ onNavigate }: ScreenProps) {
     return (
       <div className='grid grid-cols-3 gap-6'>
         {list.map((n) => (
-          <NoteCard
+          <HomeNoteCard
             key={n.id}
             note={n}
             showBookmark={showBookmark}
