@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { HomeButton } from '../components/HomeButton'
 import { Button } from '../components/ui/Button'
 import { Logo } from '../components/ui/Logo'
 import { getCurrentUser, getFolderNotes, getFolders } from '../data/api'
@@ -20,7 +21,7 @@ export function EkranProfiluUzytkownika({ onNavigate }: ScreenProps) {
             onNavigate('EkranStronyGlownej')
           }}
         />
-        <p>Tu będzie HomeButton</p>
+        <HomeButton onGoHome={() => onNavigate('EkranStronyGlownej')} />{' '}
       </header>
 
       <main className='flex flex-1 p-8'>
