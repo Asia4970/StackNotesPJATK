@@ -8,7 +8,7 @@ export function HomeButton({ onGoHome }: HomeButtonProps) {
   return (
     <Button
       aria-label='Strona główna'
-      className='size-12 bg-beige-100 px-0 text-blue-700'
+      className='size-12 color-blue-700 px-0 color-blue-700'
       onClick={onGoHome}
     >
       <svg
