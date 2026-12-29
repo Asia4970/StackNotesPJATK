@@ -16,10 +16,8 @@ const base =
 
 // Warianty jak przycisk "zapisz" z Figmy
 const variants: Record<Variant, string> = {
-  primary:
-    'border border-beige-300 bg-beige-200 text-blue-500 shadow-card hover:bg-beige-300',
-  secondary:
-    'border border-beige-300 bg-beige-100 text-blue-500 shadow-card hover:bg-beige-200',
+  primary: 'border border-beige-300 bg-beige-200 text-blue-500 shadow-card hover:bg-beige-300',
+  secondary: 'border border-beige-300 bg-beige-100 text-blue-500 shadow-card hover:bg-beige-200',
   ghost: 'text-blue-500 hover:bg-beige-200',
   danger: 'bg-danger text-white hover:bg-danger/90',
 }
