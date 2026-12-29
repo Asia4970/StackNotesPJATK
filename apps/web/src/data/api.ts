@@ -30,3 +30,40 @@ export function getFolderNotes(folderId: string): Note[] {
 export function getCurrentUser(): User {
   return currentUser
 }
+export type NoteDraft = {
+  id: string
+  title: string
+  description: string
+  category: string
+}
+
+function draftsKey(): string {
+  return `note-drafts-${getCurrentUser().id}`
+}
+
+export function getNoteDrafts(): NoteDraft[] {
+  try {
+    const raw = localStorage.getItem(draftsKey())
+    return raw ? (JSON.parse(raw) as NoteDraft[]) : []
+  } catch {
+    return []
+  }
+}
+
+export function saveNoteDraft(draft: NoteDraft): void {
+  try {
+    const others = getNoteDrafts().filter((d) => d.id !== draft.id)
+    localStorage.setItem(draftsKey(), JSON.stringify([draft, ...others]))
+  } catch {
+    // brak dostępu do pamięci przeglądarki
+  }
+}
+
+export function deleteNoteDraft(id: string): void {
+  try {
+    const rest = getNoteDrafts().filter((d) => d.id !== id)
+    localStorage.setItem(draftsKey(), JSON.stringify(rest))
+  } catch {
+    // brak dostępu do pamięci przeglądarki
+  }
+}
