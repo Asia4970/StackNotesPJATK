@@ -10,15 +10,16 @@ type ButtonProps = ComponentProps<'button'> & {
 
 // Klasy wspólne dla wszystkich wariantów
 const base =
-  'inline-flex items-center justify-center gap-2 rounded-lg font-semibold transition-colors ' +
-  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ' +
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors ' +
+  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ' +
   'disabled:cursor-not-allowed disabled:opacity-50'
 
 // Warianty z Figmy (Variant = Primary/Secondary)
 const variants: Record<Variant, string> = {
-  primary: 'bg-primary text-on-primary hover:bg-primary-hover',
-  secondary: 'border border-primary text-primary hover:bg-primary/10',
-  ghost: 'text-primary hover:bg-primary/10',
+  primary: 'bg-blue-500 text-white shadow-card hover:bg-blue-700',
+  secondary:
+    'border border-blue-300 bg-blue-100 text-blue-700 shadow-card hover:bg-blue-300',
+  ghost: 'text-blue-500 hover:bg-blue-100',
   danger: 'bg-danger text-on-primary hover:bg-danger/90',
 }
 
