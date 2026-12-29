@@ -2,15 +2,21 @@ import { useState } from 'react'
 import { HomeButton } from '../components/HomeButton'
 import { Button } from '../components/ui/Button'
 import { Logo } from '../components/ui/Logo'
-import { getCurrentUser, getFolderNotes, getFolders } from '../data/api'
+import {
+  getCurrentUser,
+  getFolderNotes,
+  getFolders,
+  getNoteDrafts,
+} from '../data/api'
 import type { ScreenProps } from '../types'
 
-type Tab = 'moje' | 'foldery'
+type Tab = 'moje' | 'foldery' | 'robocze'
 
 export function EkranProfiluUzytkownika({ onNavigate }: ScreenProps) {
   const [tab, setTab] = useState<Tab>('moje')
   const user = getCurrentUser()
   const folders = getFolders()
+  const drafts = getNoteDrafts()
 
   return (
     <div className='flex min-h-screen flex-col bg-beige-100 text-black'>
@@ -47,10 +53,16 @@ export function EkranProfiluUzytkownika({ onNavigate }: ScreenProps) {
               onClick={() => setTab('foldery')}
             >
               Foldery
-            </Button>
-            <Button className='bg-white text-black' disabled>
-              Ustawienia
-            </Button>
+</Button>
+<Button
+  className={tab === 'robocze' ? 'bg-beige-200 text-black' : 'bg-white text-black'}
+  onClick={() => setTab('robocze')}
+>
+  Wersje robocze
+</Button>
+<Button className='bg-white text-black' disabled>
+  Ustawienia
+</Button>
           </nav>
 
           <section className='col-span-3 flex flex-col items-center gap-6 rounded-card bg-beige-100 p-8'>
@@ -81,6 +93,23 @@ export function EkranProfiluUzytkownika({ onNavigate }: ScreenProps) {
                 ))}
               </div>
             )}
+            {tab === 'robocze' && (
+  <div className='flex w-full flex-col gap-3'>
+    <h2 className='text-blue-700'>Wersje robocze</h2>
+    {drafts.length === 0 && <p className='text-muted'>Brak wersji roboczych</p>}
+    {drafts.map((d) => (
+      <button
+        key={d.id}
+        type='button'
+        onClick={() => onNavigate('EkranUdostepnieniaNotatki', d.id)}
+        className='flex flex-col gap-1 rounded-card bg-beige-200 p-4 text-left'
+      >
+        <span className='truncate font-semibold'>{d.title || 'Bez tytułu'}</span>
+        <span className='text-muted'>{d.category || 'Bez kategorii'}</span>
+      </button>
+    ))}
+  </div>
+)}
           </section>
         </div>
       </main>

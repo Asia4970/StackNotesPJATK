@@ -14,13 +14,12 @@ const base =
   'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ' +
   'disabled:cursor-not-allowed disabled:opacity-50'
 
-// Warianty z Figmy (Variant = Primary/Secondary)
+// Warianty jak przycisk "zapisz" z Figmy
 const variants: Record<Variant, string> = {
-  primary: 'bg-blue-500 text-white shadow-card hover:bg-blue-700',
-  secondary:
-    'border border-blue-300 bg-blue-100 text-blue-700 shadow-card hover:bg-blue-300',
-  ghost: 'text-blue-500 hover:bg-blue-100',
-  danger: 'bg-danger text-on-primary hover:bg-danger/90',
+  primary: 'border border-beige-300 bg-beige-200 text-blue-500 shadow-card hover:bg-beige-300',
+  secondary: 'border border-beige-300 bg-beige-100 text-blue-500 shadow-card hover:bg-beige-200',
+  ghost: 'text-blue-500 hover:bg-beige-200',
+  danger: 'bg-danger text-white hover:bg-danger/90',
 }
 
 // Rozmiary z Figmy (Size = Small/Medium/Large)
